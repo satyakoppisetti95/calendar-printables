@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# UPDATE AFTER DEPLOYMENT: Replace with your Netlify URL
+# Sitemap: https://your-app-name.netlify.app/sitemap.xml
+

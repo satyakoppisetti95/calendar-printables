@@ -1,0 +1,19 @@
+{
+  "name": "Photo Calendar Creator",
+  "short_name": "Calendar Creator",
+  "description": "Create beautiful printable photo calendars with your favorite images",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#f97316",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
