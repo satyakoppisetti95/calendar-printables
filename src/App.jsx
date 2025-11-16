@@ -466,13 +466,8 @@ function App() {
 
         {/* Header */}
         <div className="bg-orange-500 rounded-lg px-6 py-4 flex items-center gap-3 no-print">
-          <svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-            <circle cx="8" cy="8" r="2.5" />
-            <circle cx="16" cy="8" r="2.5" />
-            <circle cx="12" cy="16" r="2.5" />
-            <path d="M8 8 Q12 12 16 8" stroke="currentColor" strokeWidth="1.5" fill="none" />
-            <path d="M8 8 Q12 12 12 16" stroke="currentColor" strokeWidth="1.5" fill="none" />
-            <path d="M16 8 Q12 12 12 16" stroke="currentColor" strokeWidth="1.5" fill="none" />
+          <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
           </svg>
           <h1 className="text-2xl font-semibold text-white">Photo Calendar Creator</h1>
         </div>
